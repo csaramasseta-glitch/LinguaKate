@@ -1,0 +1,102 @@
+/* Основной контейнер */
+.ru-note {
+    background: #fdfaf4;
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+/* Главный заголовок */
+.ru-main-title {
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #0b6e4f;
+    border-left: 8px solid #ff8c42;
+    padding-left: 12px;
+}
+
+/* Заголовки блоков */
+.ru-title {
+    background: linear-gradient(90deg, #ff8c42, #ffa85c);
+    color: white;
+    padding: 10px 14px;
+    border-radius: 10px;
+    margin: 18px 0 12px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* Блоки */
+.ru-block {
+    background: #e8f7ff;
+    border-left: 6px solid #0b6e4f;
+    padding: 14px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+}
+
+/* Элементы со стрелками */
+.ru-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0;
+}
+
+.ru-label {
+    background: #0b6e4f;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.ru-arrow {
+    font-size: 22px;
+    color: #ff8c42;
+    font-weight: bold;
+}
+
+.ru-result {
+    background: #c7ffd8;
+    padding: 6px 10px;
+    border-radius: 8px;
+}
+
+/* Таблицы */
+.ru-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+.ru-table th {
+    background: #0b6e4f;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+.ru-table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.ru-table tr:nth-child(even) {
+    background: #f7faff;
+}
+
+/* Списки */
+.ru-list {
+    padding-left: 20px;
+}
+
+.ru-list li {
+    margin-bottom: 6px;
+    color: #0b6e4f;
+    font-weight: 500;
+}

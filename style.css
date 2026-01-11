@@ -480,3 +480,82 @@ h1, h2 {
         font-size: 14px;
     }
 }
+
+/* Заголовок конспекта */
+.geo-title {
+    background: var(--accent-red);
+    color: white;
+    padding: 10px 14px;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    font-size: 18px;
+    letter-spacing: 0.5px;
+}
+
+/* Контейнер схемы */
+.geo-block {
+    background: var(--beige);
+    padding: 14px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    margin-bottom: 20px;
+}
+
+/* Строка схемы */
+.geo-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+/* Подписи */
+.geo-label {
+    background: var(--burgundy);
+    color: white;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* Стрелка */
+.geo-arrow {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--accent-red);
+}
+
+/* Результат */
+.geo-result {
+    background: var(--beige-dark);
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* Таблица */
+.geo-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+.geo-table th {
+    background: var(--burgundy);
+    color: white;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.geo-table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.geo-table tr:nth-child(even) {
+    background: #f7f2eb;
+}
