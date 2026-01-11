@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>English Kate</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="logo-ribbon">
+        <span class="logo-text">English Kate</span>
+    </div>
+    <nav class="main-nav">
+        <button class="nav-btn" data-target="home">Главная</button>
+        <button class="nav-btn" data-target="dictionary">Словарь</button>
+        <button class="nav-btn" data-target="grammar">Грамматика</button>
+        <button class="nav-btn" data-target="library">Библиотека</button>
+        <button class="nav-btn" data-target="geography">География</button>
+    </nav>
+</header>
+
+<main>
+
+    <!-- ГЛАВНАЯ -->
+    <section id="home" class="page active">
+        <div class="hero" id="hero-about">
+            <div class="hero-overlay">
+                <h1>Welcome to English Kate</h1>
+                <p>Нажмите на картинку, чтобы узнать о сайте</p>
+            </div>
+        </div>
+
+        <section class="collage-section">
+            <h2>Англия в фотографиях</h2>
+            <div class="collage-grid">
+                <div class="collage-item collage1"></div>
+                <div class="collage-item collage2"></div>
+                <div class="collage-item collage3"></div>
+                <div class="collage-item collage4"></div>
+                <div class="collage-item collage5"></div>
+                <div class="collage-item collage6"></div>
+            </div>
+        </section>
+    </section>
+
+    <!-- О САЙТЕ -->
+    <section id="about" class="page">
+        <div class="inner-page">
+            <h2>О сайте</h2>
+            <p>Этот сайт предназначен для изучения английского языка и погружение в культуру страны.</p>
+        </div>
+    </section>
+
+    <!-- СЛОВАРЬ -->
+    <section id="dictionary" class="page">
+        <div class="inner-page dictionary-page">
+            <aside class="sidebar">
+                <button class="side-btn" data-dict="business">Бизнес-словарь</button>
+                <button class="side-btn" data-dict="phrasebook">Разговорник</button>
+                <button class="side-btn" data-dict="frequent">Самые часто употребляемые слова</button>
+            </aside>
+            <div class="content-panel">
+
+                <!-- Бизнес-словарь -->
+                <div class="dict-block" id="dict-business">
+                    <h2>Бизнес-словарь</h2>
+                    <input type="text" class="search-input" placeholder="Поиск по словам..." data-list="business-list">
+                    <div class="word-columns" id="business-list">
+                        <ul>
+                            <li>арбуз</li>
+                            <li>ананас</li>
+                            <li>апельсин</li>
+                            <li>акция</li>
+                            <li>аренда</li>
+                        </ul>
+                        <ul>
+                            <li>бочка</li>
+                            <li>банк</li>
+                            <li>бюджет</li>
+                            <li>бонус</li>
+                            <li>баланс</li>
+                        </ul>
+                        <ul>
+                            <li>дыня</li>
+                            <li>договор</li>
+                            <li>дивиденд</li>
+                            <li>директор</li>
+                            <li>очки</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Разговорник -->
+                <div class="dict-block" id="dict-phrasebook">
+                    <h2>Разговорник</h2>
+                    <input type="text" class="search-input" placeholder="Поиск по словам..." data-list="phrasebook-list">
+                    <div class="word-columns" id="phrasebook-list">
+                        <ul>
+                            <li>арбуз</li>
+                            <li>аптека</li>
+                            <li>адрес</li>
+                            <li>автобус</li>
+                            <li>аэропорт</li>
+                        </ul>
+                        <ul>
+                            <li>бочка</li>
+                            <li>билет</li>
+                            <li>больница</li>
+                            <li>бар</li>
+                            <li>ботинки</li>
+                        </ul>
+                        <ul>
+                            <li>дыня</li>
+                            <li>дом</li>
+                            <li>дискотека</li>
+                            <li>кокос</li>
+                            <li>очки</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Часто употребляемые -->
+                <div class="dict-block" id="dict-frequent">
+                    <h2>Самые часто употребляемые слова</h2>
+                    <input type="text" class="search-input" placeholder="Поиск по словам..." data-list="frequent-list">
+                    <div class="word-columns" id="frequent-list">
+                        <ul>
+                            <li>арбуз</li>
+                            <li>автор</li>
+                            <li>авто</li>
+                            <li>анализ</li>
+                            <li>аромат</li>
+                        </ul>
+                        <ul>
+                            <li>бочка</li>
+                            <li>брат</li>
+                            <li>бумага</li>
+                            <li>буква</li>
+                            <li>бизнес</li>
+                        </ul>
+                        <ul>
+                            <li>дыня</li>
+                            <li>дом</li>
+                            <li>дело</li>
+                            <li>картошка</li>
+                            <li>очки</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ГРАММАТИКА -->
+    <section id="grammar" class="page">
+        <div class="inner-page grammar-page">
+            <aside class="sidebar">
+                <button class="side-btn" data-gram="present">Present Simple</button>
+                <button class="side-btn" data-gram="past">Past Simple</button>
+            </aside>
+            <div class="content-panel">
+
+                <div class="grammar-block" id="gram-present">
+                    <h2>Present Simple</h2>
+                    <p>Презент симпл это время в английском языке...</p>
+                </div>
+
+                <div class="grammar-block" id="gram-past">
+                    <h2>Past Simple</h2>
+                    <p>Паст симпл это время в английском языке...</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- БИБЛИОТЕКА -->
+    <section id="library" class="page">
+        <div class="inner-page library-page">
+            <h2>Библиотека</h2>
+            <div class="library-list">
+                <!-- 10 ячеек -->
+                <div class="library-item">
+                    <div class="lib-img"></div>
+                    <div class="lib-text">Здесть будет текст...</div>
+                </div>
+                <div class="library-item">
+                    <div class="lib-img"></div>
+                    <div class="lib-text">Здесть будет текст...</div>
+                </div>
+                <div class="library-item">
+                    <div class="lib-img"></div>
+                    <div class="lib-text">Здесть будет текст...</div>
+                </div>
+                <div class="library-item">
+                    <div class="lib-img"></div>
+                    <div class="lib-text">Здесть будет текст...</div>
+                </div>
+                <div class="library-item">
+                    <div class="lib-img"></div>
+                    <div class="lib-text">Здесть будет текст...</div>
+                </div>
+                <div class="library-item">
+                    <div class="lib-img"></div>
+                    <div class="lib-text">Здесть будет текст...</div>
+                </div>
+                <div class="library-item">
+                    <div class="lib-img"></div>
+                    <div class="lib-text">Здесть будет текст...</div>
+                </div>
+                <div class="library-item">
+                    <div class="lib-img"></div>
+                    <div class="lib-text">Здесть будет текст...</div>
+                </div>
+                <div class="library-item">
+                    <div class="lib-img"></div>
+                    <div class="lib-text">Здесть будет текст...</div>
+                </div>
+                <div class="library-item">
+                    <div class="lib-img"></div>
+                    <div class="lib-text">Здесть будет текст...</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ГЕОГРАФИЯ -->
+    <section id="geography" class="page">
+        <div class="inner-page">
+            <h2>География</h2>
+            <p>Самые чудесные места</p>
+        </div>
+    </section>
+
+</main>
+
+<footer class="main-footer">
+    <div class="bus-footer">
+        <div class="bus-body">
+            <div class="bus-window-row">
+                <span class="bus-window"></span>
+                <span class="bus-window"></span>
+                <span class="bus-window"></span>
+                <span class="bus-window"></span>
+            </div>
+            <div class="bus-window-row lower">
+                <span class="bus-window"></span>
+                <span class="bus-window"></span>
+                <span class="bus-window"></span>
+            </div>
+            <div class="bus-wheels">
+                <span class="wheel"></span>
+                <span class="wheel"></span>
+            </div>
+        </div>
+        <div class="footer-text">English Kate</div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

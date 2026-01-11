@@ -1,0 +1,482 @@
+:root {
+    --burgundy: #7b1b35;
+    --burgundy-dark: #4b0f20;
+    --beige: #f4e4cf;
+    --beige-dark: #e3cfb0;
+    --accent-red: #d4122f;
+    --text-dark: #2c2220;
+    --white: #ffffff;
+}
+
+/* СБРОС И БАЗОВОЕ */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #f8f1e7, #fdf9f5);
+    color: var(--text-dark);
+}
+
+/* ХЕДЕР */
+
+.main-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: linear-gradient(90deg, var(--burgundy), var(--burgundy-dark));
+    color: var(--white);
+    padding: 10px 16px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.25);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.logo-ribbon {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    padding: 6px 14px;
+    background: var(--accent-red);
+    position: relative;
+    clip-path: polygon(0 0, 100% 0, 92% 50%, 100% 100%, 0 100%);
+}
+
+.logo-ribbon::before,
+.logo-ribbon::after {
+    content: "";
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    background: var(--accent-red);
+    top: 50%;
+    transform: translateY(-50%) rotate(45deg);
+}
+
+.logo-ribbon::before {
+    left: -7px;
+}
+
+.logo-ribbon::after {
+    right: -7px;
+}
+
+.logo-text {
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.nav-btn {
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    background: var(--beige);
+    color: var(--burgundy-dark);
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.25);
+}
+
+.nav-btn:hover {
+    transform: translateY(-1px);
+    background: var(--beige-dark);
+}
+
+.nav-btn.active {
+    background: var(--accent-red);
+    color: var(--white);
+}
+
+/* СТРАНИЦЫ */
+
+main {
+    padding: 16px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.page {
+    display: none;
+    animation: fadeIn 0.35s ease;
+}
+
+.page.active {
+    display: block;
+}
+
+.inner-page {
+    background: rgba(244, 228, 207, 0.9);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+h1, h2 {
+    color: var(--burgundy-dark);
+    margin-bottom: 14px;
+}
+
+/* ГЕРОЙ (большая картинка) */
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+    margin-bottom: 24px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    background-image:
+        linear-gradient(to bottom, rgba(0,0,0,0.25), rgba(0,0,0,0.6)),
+        url("https://images.pexels.com/photos/460672/pexels-photo-460672.jpeg?auto=compress&cs=tinysrgb&w=1600");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    text-align: center;
+    padding: 10px;
+}
+
+.hero-overlay h1 {
+    color: var(--white);
+    font-size: 26px;
+    text-shadow: 0 3px 8px rgba(0,0,0,0.7);
+}
+
+.hero-overlay p {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+/* КОЛЛАЖ */
+
+.collage-section h2 {
+    margin-bottom: 12px;
+}
+
+.collage-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 8px;
+}
+
+.collage-item {
+    height: 120px;
+    border-radius: 14px;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.18);
+}
+
+/* Можно подставить свои картинки */
+.collage1 {
+    background-image: url("https://images.pexels.com/photos/221166/pexels-photo-221166.jpeg?auto=compress&cs=tinysrgb&w=800");
+}
+.collage2 {
+    background-image: url("https://images.pexels.com/photos/460672/pexels-photo-460672.jpeg?auto=compress&cs=tinysrgb&w=800");
+}
+.collage3 {
+    background-image: url("https://images.pexels.com/photos/672532/pexels-photo-672532.jpeg?auto=compress&cs=tinysrgb&w=800");
+}
+.collage4 {
+    background-image: url("https://images.pexels.com/photos/50632/pexels-photo-50632.jpeg?auto=compress&cs=tinysrgb&w=800");
+}
+.collage5 {
+    background-image: url("https://images.pexels.com/photos/460672/pexels-photo-460672.jpeg?auto=compress&cs=tinysrgb&w=800");
+}
+.collage6 {
+    background-image: url("https://images.pexels.com/photos/672532/pexels-photo-672532.jpeg?auto=compress&cs=tinysrgb&w=800");
+}
+
+/* СЛОВАРЬ И ГРАММАТИКА */
+
+.dictionary-page,
+.grammar-page {
+    display: flex;
+    gap: 16px;
+}
+
+.sidebar {
+    min-width: 170px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.side-btn {
+    border: none;
+    border-radius: 14px;
+    padding: 10px 12px;
+    background: var(--burgundy);
+    color: var(--white);
+    cursor: pointer;
+    text-align: left;
+    font-size: 14px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.25);
+    transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.side-btn:hover {
+    background: var(--burgundy-dark);
+    transform: translateY(-1px);
+}
+
+.side-btn.active {
+    background: var(--accent-red);
+}
+
+.content-panel {
+    flex: 1;
+    background: var(--beige);
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: inset 0 0 0 1px rgba(123,27,53,0.15);
+}
+
+/* Блоки внутри панели */
+
+.dict-block,
+.grammar-block {
+    display: none;
+}
+
+.dict-block.active,
+.grammar-block.active {
+    display: block;
+}
+
+/* Поиск и список слов */
+
+.search-input {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(0,0,0,0.15);
+    font-size: 14px;
+}
+
+.word-columns {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.word-columns ul {
+    list-style: none;
+}
+
+.word-columns li {
+    padding: 4px 6px;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.7);
+    margin-bottom: 4px;
+    font-size: 14px;
+}
+
+/* БИБЛИОТЕКА */
+
+.library-page h2 {
+    margin-bottom: 14px;
+}
+
+.library-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.library-item {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 12px;
+    padding: 10px;
+    border-radius: 14px;
+    background: var(--beige);
+    box-shadow: 0 3px 9px rgba(0,0,0,0.16);
+}
+
+.lib-img {
+    border-radius: 12px;
+    background-image: url("https://images.pexels.com/photos/221166/pexels-photo-221166.jpeg?auto=compress&cs=tinysrgb&w=800");
+    background-size: cover;
+    background-position: center;
+}
+
+.lib-text {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+
+/* ФУТЕР С АВТОБУСОМ */
+
+.main-footer {
+    margin-top: 30px;
+    padding: 12px 0 22px;
+    background: linear-gradient(180deg, var(--burgundy-dark), #1a0a0f);
+    color: var(--white);
+}
+
+.bus-footer {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 0 16px;
+}
+
+.bus-body {
+    position: relative;
+    width: 260px;
+    height: 80px;
+    background: var(--accent-red);
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    margin-right: 16px;
+}
+
+.bus-window-row {
+    display: flex;
+    gap: 6px;
+    padding: 8px 12px;
+}
+
+.bus-window-row.lower {
+    padding-top: 4px;
+}
+
+.bus-window {
+    flex: 1;
+    height: 16px;
+    border-radius: 4px;
+    background: linear-gradient(180deg, #e0f4ff, #9bd0ff);
+}
+
+.bus-wheels {
+    position: absolute;
+    bottom: -14px;
+    left: 32px;
+    right: 32px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.wheel {
+    width: 26px;
+    height: 26px;
+    background: #111;
+    border-radius: 50%;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    position: relative;
+}
+
+.wheel::after {
+    content: "";
+    position: absolute;
+    inset: 6px;
+    border-radius: 50%;
+    background: #555;
+}
+
+.footer-text {
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+/* АНИМАЦИЯ */
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* АДАПТИВ */
+
+@media (max-width: 768px) {
+    main {
+        padding: 12px;
+    }
+
+    .dictionary-page,
+    .grammar-page {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .side-btn {
+        flex: 1 1 calc(50% - 8px);
+    }
+
+    .library-item {
+        grid-template-columns: 90px 1fr;
+    }
+
+    .hero {
+        height: 180px;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-header {
+        padding: 8px 10px;
+    }
+
+    .main-nav {
+        gap: 6px;
+    }
+
+    .nav-btn {
+        flex: 1 1 calc(50% - 6px);
+        font-size: 12px;
+        padding: 6px 8px;
+    }
+
+    .word-columns {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .library-item {
+        grid-template-columns: 1fr;
+    }
+
+    .bus-body {
+        width: 210px;
+    }
+
+    .footer-text {
+        font-size: 14px;
+    }
+}
